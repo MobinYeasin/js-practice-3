@@ -1,0 +1,185 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10131c;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    min-height: 100vh;
+}
+
+/* Common Box */
+
+.box {
+    width: 360px;
+    padding: 35px;
+    background: #1b2030;
+    border: 1px solid #30384c;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+    transition: 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-6px);
+    border-color: #56617b;
+}
+
+/* Icons */
+
+.icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    border-radius: 15px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.delete-icon {
+    background: rgba(255, 45, 65, 0.15);
+    color: #ff4659;
+}
+
+.login-icon {
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+}
+
+/* Headings */
+
+.box h2 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.box p {
+    color: #9ca3af;
+    font-size: 14px;
+    margin-bottom: 22px;
+}
+
+/* Text Inputs */
+
+.box input:not([type="checkbox"]) {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 16px;
+    background: #111623;
+    color: white;
+    border: 1px solid #343d52;
+    border-radius: 9px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.box input:not([type="checkbox"]):focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.12);
+}
+
+/* Buttons */
+
+.box button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Delete Button */
+
+.delete-box button {
+    background: #e63950;
+}
+
+.delete-box button:hover:not(:disabled) {
+    background: #ff1f3d;
+}
+
+/* Login Button */
+
+.login-box button {
+    background: #2563eb;
+}
+
+.login-box button:hover {
+    background: #1d4ed8;
+}
+
+/* Disabled Button */
+
+.box button:disabled {
+    background: #454b59;
+    color: #999;
+    cursor: not-allowed;
+}
+
+/* Show Password Checkbox */
+
+.show-password {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 15px;
+    cursor: pointer;
+}
+
+.show-password input {
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+.show-password label {
+    color: #9ca3af;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* Messages */
+
+#errorMsg,
+#success {
+    width: fit-content;
+    margin: 15px auto 0;
+    padding: 10px 14px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+#errorMsg {
+    background: rgba(255, 30, 50, 0.15);
+    color: #ff6676;
+    border: 1px solid #a52c40;
+}
+
+#success {
+    background: rgba(50, 205, 100, 0.15);
+    color: #55df85;
+    border: 1px solid #278b4b;
+}

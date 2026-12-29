@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Practice 3</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Delete Box -->
+        <div class="box delete-box">
+
+            <div class="icon delete-icon">!</div>
+
+            <h2 id="deleteHeading">Delete Account</h2>
+
+            <p id="deleteText">This action cannot be undone.</p>
+
+            <input
+                id="deleteInput"
+                type="text"
+                placeholder='Type "DELETE"'
+            >
+
+            <button id="deleteBtn" disabled>
+                Delete Account
+            </button>
+
+        </div>
+
+
+        <!-- Login Box -->
+        <div class="box login-box">
+
+            <div class="icon login-icon">↗</div>
+
+            <h2>Welcome Back</h2>
+
+            <p class="subtitle">Login to your account</p>
+
+            <input
+                id="info"
+                type="email"
+                placeholder="Email Address"
+            >
+
+            <input
+                id="password"
+                type="password"
+                placeholder="Password"
+            >
+
+            <!-- Show Password -->
+            <div class="show-password">
+
+                <input type="checkbox" id="showPassword">
+
+                <label for="showPassword">Show Password</label>
+
+            </div>
+
+            <button id="loginBtn">
+                Login
+            </button>
+
+            <p id="errorMsg" style="display: none;">
+                Invalid / Mismatched Information!
+            </p>
+
+            <p id="success" style="display: none;">
+                Login Successful!
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
